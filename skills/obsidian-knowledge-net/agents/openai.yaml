@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Knowledge Net"
+  short_description: "Capture and retrieve linked development knowledge"
+  default_prompt: "Use $obsidian-knowledge-net to capture, synthesize, retrieve, or audit development knowledge in a selected Obsidian vault."
